@@ -5,7 +5,7 @@
 
 :root {
   /* Шрифт */
-  --font-family: 'IBM Plex mono', monospace;
+  --font-family: 'IBM Plex Mono', 'Courier New', monospace;
 
   /* Фон страницы: цвет в тон изображения + сама картинка */
   --page-bg: #000028;
@@ -13,9 +13,7 @@
 
   /* Цвета текста */
   --text-color: #f1b2ce;
-  --nav-color: #f1b2ce;
   --accent-color: #ff0071;
-  --title-gradient: linear-gradient(120deg, #ffb1d8, #ff0071 55%, #d4005f);
 
   /* Плашка-выделение (маркер) и индикатор REC */
   --highlight-bg: #ff0071;
