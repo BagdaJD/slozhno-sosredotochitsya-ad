@@ -5,20 +5,48 @@
 */
 
 :root.theme-light {
+  /* Фон: цвет в тон светлого изображения + сама картинка */
   --page-bg: #fff;
   --cover-image: url('../images/cover-image-light.png');
+
+  /* Цвета текста */
   --text-color: #353430;
   --nav-color: #353430;
   --accent-color: #ff0071;
   --title-gradient: linear-gradient(120deg, #ffcbe0, #ff5fa8 60%, #ff0071);
+
+  /* Плашка-выделение и индикатор REC */
   --highlight-bg: #ff8dcb;
   --highlight-text: #353430;
   --rec-color: #353430;
   --rec-opacity: 0;
 }
 
+/* Переопределение фона и цвета текста .page в светлой теме */
 .theme-light .page {
   background-color: #fff;
   background-image: url('../images/cover-image-light.png');
   color: #353430;
+}
+
+/*
+  Авто-тема (класс theme-auto): тёмная задана по умолчанию в variables.css.
+  При media prefers-color-scheme: light переопределяем только те переменные,
+  которые отличаются от тёмной. Правило :root в media-блоке относится к классу
+  theme-auto, а принудительные темы (theme-light / theme-dark, специфичность выше)
+  всегда переопределяют media-блок.
+*/
+@media (prefers-color-scheme: light) {
+  :root {
+    --page-bg: #fff;
+    --cover-image: url('../images/cover-image-light.png');
+    --text-color: #353430;
+    --nav-color: #353430;
+    --accent-color: #ff0071;
+    --title-gradient: linear-gradient(120deg, #ffcbe0, #ff5fa8 60%, #ff0071);
+    --highlight-bg: #ff8dcb;
+    --highlight-text: #353430;
+    --rec-color: #353430;
+    --rec-opacity: 0;
+  }
 }

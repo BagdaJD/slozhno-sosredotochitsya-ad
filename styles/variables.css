@@ -1,6 +1,6 @@
 /*
   Все переменные проекта.
-  Основная тема — тёмная (Неон), значения заданы для неё.
+  Основная тема — тёмная (Неон), задана по умолчанию.
 */
 
 :root {
@@ -22,20 +22,4 @@
   --highlight-text: #000028;
   --rec-color: #ff0071;
   --rec-opacity: 1;
-}
-
-/* Автоматическая тема: светлая, если в ОС выбрана светлая */
-@media (prefers-color-scheme: light) {
-  :root {
-    --page-bg: #fff;
-    --cover-image: url('../images/cover-image-light.png');
-    --text-color: #353430;
-    --nav-color: #353430;
-    --accent-color: #ff0071;
-    --title-gradient: linear-gradient(120deg, #ffcbe0, #ff5fa8 60%, #ff0071);
-    --highlight-bg: #ff8dcb;
-    --highlight-text: #353430;
-    --rec-color: #353430;
-    --rec-opacity: 0;
-  }
 }

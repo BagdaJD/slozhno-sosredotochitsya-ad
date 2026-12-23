@@ -71,25 +71,34 @@ body {
   color: inherit;
   font: inherit;
   cursor: pointer;
-  transition: opacity 0.3s ease;
+  transition: opacity 0.3s ease, border-color 0.3s ease;
 }
 
+/* Неактивные кнопки слегка приглушены */
 .header__theme-menu-button_type_light,
-.header__theme-menu-button_type_dark {
-  border-color: currentColor;
+.header__theme-menu-button_type_dark,
+.header__theme-menu-button_type_auto {
   opacity: 0.6;
 }
 
-.header__theme-menu-button_active {
-  opacity: 1;
-}
-
+/* При наведении — рамка по всем сторонам, цвет текста с прозрачностью */
 .header__theme-menu-button:hover {
+  border-color: color-mix(in srgb, currentColor 60%, transparent);
   opacity: 1;
 }
 
+/* При фокусе — нижняя граница, цвет = цвет текста */
 .header__theme-menu-button:focus-visible {
-  outline: 1px solid var(--accent-color);
+  border-bottom: 1px solid currentColor;
+  opacity: 1;
+  outline: none;
+}
+
+/* Активная кнопка: рамка по всем сторонам, цвет = текст, клик недоступен */
+.header__theme-menu-button_active {
+  border-color: currentColor;
+  opacity: 1;
+  pointer-events: none;
 }
 
 /* REC-индикатор: абсолютное позиционирование, только декоративный */
@@ -321,6 +330,17 @@ body {
     padding-block: clamp(24px, 4vw, 40px);
   }
 
+  /* Меню тем: горизонтальный ряд, прижат к правому верхнему углу */
+  .header__theme-menu {
+    justify-self: end;
+    align-self: start;
+  }
+
+  .header__theme-menu-list {
+    flex-direction: row;
+    gap: 14px;
+  }
+
   /* Планшет/десктоп формула заголовка */
   .hero__title,
   .footer__title {
@@ -339,5 +359,10 @@ body {
 
   .gallery {
     grid-template-columns: repeat(4, 1fr);
+  }
+
+  .card-list {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
   }
 }
