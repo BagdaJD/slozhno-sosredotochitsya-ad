@@ -4,7 +4,17 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
     <title>Сложно сосредоточиться</title>
+    <link rel="icon" href="./images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/mobile-icon.png" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
     <script src="./scripts/script.js"></script>
   </head>
   <body class="page">
@@ -35,6 +45,130 @@
           </li>
         </ul>
       </nav>
+
+      <div class="header__rec" aria-hidden="true">
+        <span class="header__rec-label">REC</span>
+      </div>
+
+      <section class="hero">
+        <h1 class="hero__title">no focus</h1>
+        <p class="hero__text title-decor">
+          Что делать, когда не можешь делать ничего.<br />
+          Или почему нам так сложно сконцентрироваться,<br />
+          особенно когда очень надо
+        </p>
+      </section>
     </header>
+
+    <main class="main">
+      <section class="section why-focus">
+        <div class="section__block">
+          <h2 class="section__title">Почему сосредоточиться так сложно</h2>
+          <article class="card">
+            <h3 class="card__title title-decor">Многозадачность</h3>
+            <p class="card__text">
+              Особенно сложно сосредоточиться, когда задач много и все они —
+              важные. Где же во всём этом найти время на то, чтобы сделать
+              перерыв? А может, стоит
+              <a href="#" class="card__link">просто выдохнуть</a>?
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section how-to">
+        <div class="section__block">
+          <h2 class="section__title">Как концентрироваться лучше</h2>
+          <ul class="card-list">
+            <li class="card-list__item">
+              <article class="card">
+                <h3 class="card__title card__title_italic title-decor">
+                  Вообще не читайте новости
+                </h3>
+                <p class="card__text">
+                  Или лучше скажите, что вы делаете, когда не можете
+                  сосредоточиться? Мы все проходили через это. Иногда кажется,
+                  что весь мир против вас, а голова — это одно большое
+                  недоразумение.
+                </p>
+              </article>
+            </li>
+            <li class="card-list__item">
+              <article class="card">
+                <h3 class="card__title card__title_italic title-decor">
+                  Держите в уме три задачи
+                </h3>
+                <p class="card__text">
+                  Что помогает вам сосредоточиться? Наверное, вы уже пробовали
+                  всё: и музыку, и таймеры, и прогулки. Есть один проверенный
+                  способ — не отвлекаться и просто делать своё дело.
+                </p>
+              </article>
+            </li>
+            <li class="card-list__item">
+              <article class="card">
+                <h3 class="card__title card__title_italic title-decor">
+                  Делайте что угодно, но медленно
+                </h3>
+                <p class="card__text">
+                  Говорят, что медленный темп помогает сосредоточиться. Попробуйте
+                  делать дела не спеша, и вы увидите, как меняется ваша
+                  концентрация.
+                </p>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section gallery-section">
+        <div class="section__block">
+          <h2 class="section__title">Галерея</h2>
+          <ul class="gallery">
+            <li class="gallery__item">
+              <img
+                src="./images/street.png"
+                alt="Пустынная улица при закате"
+                loading="lazy"
+              />
+            </li>
+            <li class="gallery__item">
+              <img
+                src="./images/tape.png"
+                alt="Кассета в руке"
+                loading="lazy"
+              />
+            </li>
+            <li class="gallery__item">
+              <img
+                src="./images/books.png"
+                alt="Стопка книг"
+                loading="lazy"
+              />
+            </li>
+            <li class="gallery__item">
+              <img
+                src="./images/ice-cream.png"
+                alt="Мороженое"
+                loading="lazy"
+              />
+            </li>
+            <li class="gallery__item">
+              <img
+                src="./images/sunset.png"
+                alt="Закат над морем"
+                loading="lazy"
+              />
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer decorated-zone">
+      <div class="footer__content">
+        <h2 class="footer__title">focus</h2>
+      </div>
+    </footer>
   </body>
 </html>
